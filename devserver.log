@@ -1,0 +1,28 @@
+
+> chairlocation-ui@0.1.0 dev
+> next dev --port 3005
+
+   ▲ Next.js 15.5.14
+   - Local:        http://localhost:3005
+   - Network:      http://192.168.1.64:3005
+
+ ✓ Starting...
+ ✓ Ready in 3.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 11.2s (733 modules)
+Image with src "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=80" is using quality "100" which is not configured in images.qualities. This config will be required starting in Next.js 16.
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ ○ Compiling /workspaces/[slug] ...
+ ✓ Compiled /workspaces/[slug] in 5s (760 modules)
+ GET /api/blogs?page=2&limit=12 200 in 6326ms
+ GET /blogs 200 in 7113ms
+ GET /workspaces/shared-area-in-jeddah 200 in 8144ms
+ GET / 200 in 26773ms
+ ✓ Compiled /icon.svg in 463ms (503 modules)
+ GET /icon.svg?260801844e576538 200 in 688ms
+ GET /workspaces/shared-area-in-jeddah 200 in 1052ms
+ GET /blogs 200 in 1686ms
+ GET /blogs 200 in 182ms
+ GET / 200 in 209ms
+ GET /blogs 200 in 127ms
+^C^C
